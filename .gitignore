@@ -1,0 +1,9 @@
+# Large raw / derived data (regenerate with DataProcess.ipynb)
+Historian_Raw_Data.csv
+Historian_Wide.parquet
+HCl_pH_Model_Data.csv
+*.parquet
+
+.ipynb_checkpoints/
+__pycache__/
+.venv/
