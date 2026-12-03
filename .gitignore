@@ -1,8 +1,10 @@
-# Large raw / derived data (regenerate with DataProcess.ipynb)
-Historian_Raw_Data.csv
-Historian_Wide.parquet
+# Large raw / derived data (rebuild with combine_data.py / DataProcess.ipynb)
+Historian_Raw_Data*.csv
 HCl_pH_Model_Data.csv
 *.parquet
+!Historian_Wide_Oct01_Nov14.parquet
+!Historian_Wide_Nov15_Nov30.parquet
+timeseries_*.png
 
 .ipynb_checkpoints/
 __pycache__/
