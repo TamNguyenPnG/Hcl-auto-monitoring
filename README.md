@@ -18,6 +18,8 @@ detect abnormal HCl flow and, later, recommend HCl setpoints (operator-advisory 
 Parquet columns: `pH, HCl_PV, HCl_SP, Feed04_SP, FIC40_Running, TOT_Active` (index `DateTime`, plant local time).
 Known data issues: pH sensor stuck at 3.75 (Oct 15–21) and 0.00 (Oct 22 – Nov 4); Nov 14 missing.
 
+See **DATA_GUIDE.md** for columns, loading code and known data issues.
+
 Quick start: `python combine_data.py` then `python plot_timeseries.py`.
 
 Raw Historian export (`Historian_Raw_Data.csv`, from `Runtime.dbo.AnalogHistory`) and derived data are not committed.
@@ -27,4 +29,5 @@ After cloning, enable the output filter once:
 git config filter.stripoutput.clean "python tools/strip_nb_outputs.py"
 git config filter.stripoutput.smudge cat
 ```
+
 
